@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Materi 8 - Forms</title>
+  </head>
+  <body>
+    <h1>Materi 8 - Forms</h1>
+
+    <form>
+      <fieldset>
+        <legend>Form Data Pribadi</legend>
+        <div>
+          <label for="nama">Nama : </label>
+          <input
+            type="text"
+            name="nama"
+            id="nama"
+            placeholder="Isi nama anda"
+            required
+          />
+        </div>
+        <div>
+          <label for="email">Email : </label>
+          <input
+            type="email"
+            name="email"
+            placeholder="Isi email anda"
+            required
+          />
+        </div>
+        <div>
+          <label for="password">Password : </label>
+          <input
+            type="password"
+            name="password"
+            placeholder="Isi password anda"
+            required
+          />
+        </div>
+        <div>
+          <label for="alamat">Alamat : </label>
+          <textarea name="alamat" id="alamat" cols="30" rows="10"></textarea>
+        </div>
+        <div>
+          <label for="tanggal-lahir">Tanggal Lahir : </label>
+          <input type="date" />
+        </div>
+        <div>
+          <label for="gender"
+            >Gender :
+
+            <input type="radio" value="l" name="gender" /> Laki-laki
+            <input type="radio" value="p" name="gender" /> Perempuan
+          </label>
+        </div>
+        <div>
+          <label for="hobby"
+            >Hobby :
+
+            <input type="checkbox" value="ngoding" name="hobby" /> Ngoding
+            <input type="checkbox" value="makan" name="hobby" /> Makan
+            <input type="checkbox" value="basket" name="hobby" /> Basket
+          </label>
+        </div>
+        <div>
+          <select name="agama" id="agama">
+            <option value="" disabled selected>--pilih agama--</option>
+            <option value="budha">Budha</option>
+            <option value="hindu">Hindu</option>
+            <option value="islam">Islam</option>
+            <option value="kristen">Kristen</option>
+          </select>
+        </div>
+        <button type="submit">Submit</button>
+      </fieldset>
+    </form>
+  </body>
+</html>
